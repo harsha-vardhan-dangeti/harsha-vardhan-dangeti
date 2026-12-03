@@ -1,21 +1,20 @@
 <h1 align="center">Harsha Vardhan Dangeti</h1>
 
 <p align="center">
-  <b>Backend Engineer building AI systems</b><br/>
-  Ruby on Rails · Python · FastAPI · RAG · LangGraph agents
+  <b>Backend & AI Engineer</b><br/>
+  Ruby on Rails · Python · Sidekiq · RabbitMQ · Redis · LangGraph
 </p>
 
 <p align="center">
   <a href="https://hvd.works">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/harshavardhandangeti/">LinkedIn</a> ·
-  <a href="mailto:harshavardhan.dangeti2001@gmail.com">Email</a>
+  <a href="mailto:harshavardhan.dangeti2001@gmail.com">Email</a> ·
+  <a href="https://hvd.works/Harsha_Vardhan_Dangeti_Resume.pdf">Resume</a>
 </p>
 
 ---
 
-I'm a software developer at **Qualcomm** (Hyderabad) with 4+ years of experience shipping backend systems: APIs, background jobs, caching, and legacy modernization. For the last couple of years my work has moved toward the AI layer on top of that backend: RAG pipelines, agentic workflows with LangGraph and LangChain, and vector database integrations.
-
-I like the part of AI engineering that is mostly engineering: retrieval that returns the right thing, agents that fail safely, and services that hold up in production.
+I'm an IT Software Developer at **Qualcomm** in Hyderabad, with 4 years of building production backend systems: Rails services, Sidekiq and RabbitMQ pipelines, and storage automation across regional data centers. I'm now applying the same discipline to LLM workflows: deterministic guardrails, LLM judgment, and a human in the loop.
 
 ## What I'm looking for
 
@@ -23,38 +22,45 @@ I like the part of AI engineering that is mostly engineering: retrieval that ret
 
 Roles where I own a backend service end to end and build the LLM features that sit on it. Open to Hyderabad (hybrid) or remote within India.
 
-## What I do at Qualcomm
+## What I've built at Qualcomm
 
-- **AI systems:** built RAG pipelines and agentic workflows (LangChain, LangGraph) backed by vector stores (ChromaDB, pgvector) and a graph database (Neo4j).
-- **Compliance automation:** automated a recurring export-compliance reporting process, removing roughly two weeks of manual effort per cycle across global teams.
-- **Legacy modernization:** led Ruby and Rails upgrades of long-running internal applications, including a data-center migration with zero data loss and a 25% performance gain on one service.
-- **APIs and performance:** built REST APIs that cut manual onboarding work by 50%, and used Redis and fragment caching to reduce update times by 25%.
-- **Sharing what I learn:** delivered internal tech talks on agentic AI, vector databases, and AWS SageMaker.
+- **Storage lifecycle:** designed a 3-stage automated lifecycle (archival, rebalancing, promotion) for repositories across regional data centers, run by scheduled Sidekiq workers. Reclaimed **200 TB** of storage and cut manual cleanup by **80%**.
+- **Message reliability:** built end-to-end RabbitMQ message-status tracking (received, processing, completed, failed) across publisher and aggregator services, ending silent message loss during broker incidents. I'm on call for these services: **6 message types, 500+ messages a day**.
+- **Upgrades and a data-center move:** led the upgrade of 3 production services to Ruby 3.1.6 / Rails 6.1, raising test coverage by **15%** and cutting job processing time by **20%** (Resque to Sidekiq-Cron). Then moved them from San Diego to Las Vegas with blue-green deployments and zero data loss.
+- **Git garbage collection at scale:** rebuilt SlimFast on Ruby 3.4.5 / Rails 8.1 with Swagger-documented REST APIs and Sidekiq-Cron jobs on Redis Sentinel, reducing loose objects by **70%** across **8,000+ repositories**.
+- **Onboarding and performance:** revamped an LDAP-backed provisioning API that cut manual onboarding by **70%** (about 40 admin hours a month); rebuilt the release cache path (**25%** faster updates) and routed customers to their nearest data center (**35%** faster downloads and clones).
+- **Compliance automation:** automated export-compliance reporting, removing about **2 weeks** of manual work per cycle across global teams.
+
+## AI work
+
+- **Job Radar:** a daily job-triage pipeline in LangGraph that combines deterministic pre-filtering, LLM fit scoring, and a human-review gate before any action is taken.
+- **Tech talks** at Qualcomm on AI/ML, vector databases, AWS SageMaker, and agentic AI development.
+- **Finalist**, Qualcomm QBUZZ Hackathon 2025.
 
 ## Selected projects
 
 | Project | What it is | Stack | Links |
 | --- | --- | --- | --- |
-| **Job Hunt HQ** | Job-search command center: a tracker that takes roles from wishlist through offer. | React, JavaScript | [Code](https://github.com/harsha-vardhan-dangeti/job-hunt-hq) · [Live](https://job-hunt-hq-pi.vercel.app) |
-| **Tally** | Personal expense tracking web app. | TypeScript | [Code](https://github.com/harsha-vardhan-dangeti/tally-web) · [Live](https://tally-web-kappa.vercel.app) |
-| **Turtle Runners** | Onboarding site for a running club I'm part of. | TypeScript | [Code](https://github.com/harsha-vardhan-dangeti/turtle-runners) · [Live](https://turtle-runners.vercel.app) |
-| **hvd.works** | My portfolio: React SPA with serverless GitHub and Credly APIs on Vercel, 160+ tests. | Vite, Vercel | [Code](https://github.com/harsha-vardhan-dangeti/portfolio) · [Live](https://hvd.works) |
+| **Tally** | Offline-first expense tracker PWA that logs spends from plain text or receipt photos (in-browser OCR). | React, TypeScript, Supabase | [Code](https://github.com/harsha-vardhan-dangeti/tally-web) · [Live](https://tally-web-kappa.vercel.app) |
+| **Turtle Runners** | Platform for a Hyderabad triathlon club: events, RSVPs, training logs, admin console. | Next.js, Supabase, Strava API, Google Maps | [Code](https://github.com/harsha-vardhan-dangeti/turtle-runners) · [Live](https://turtlerunners.vercel.app) |
+| **Job Hunt HQ** | Job-search tracker with a token-authenticated REST API that a scheduled AI agent writes new roles into. | Next.js, Supabase, REST API | [Code](https://github.com/harsha-vardhan-dangeti/job-hunt-hq) · [Live](https://job-hunt-hq-pi.vercel.app) |
+| **hvd.works** | My portfolio: React SPA with serverless GitHub and Credly APIs on Vercel, 160+ tests. | React, Vite, Vercel | [Code](https://github.com/harsha-vardhan-dangeti/portfolio) · [Live](https://hvd.works) |
 
 ## Stack
 
 | Area | Tools |
 | --- | --- |
 | **Backend** | Ruby on Rails, Python, FastAPI, REST APIs, Sidekiq, RabbitMQ |
-| **AI** | LangChain, LangGraph, RAG, ChromaDB, pgvector, Neo4j, Streamlit |
+| **AI** | LangGraph, LangChain, RAG pipelines, agentic workflows, RAGAS, vector databases |
 | **Data** | MySQL, PostgreSQL, Redis |
 | **Frontend** | React, TypeScript, JavaScript |
-| **Tooling** | Docker, Jenkins, Git, RSpec, Vercel |
+| **Cloud & tooling** | AWS (S3, EC2), Docker, Jenkins, CI/CD, Git, RSpec, Vercel |
 
 ## Background
 
-- **Qualcomm**, IT Software Developer (Jul 2022 to present), Hyderabad
+- **Qualcomm**, IT Software Developer (Dec 2024 to present) and Associate IT Software Developer (Jul 2022 to Nov 2024), Hyderabad
 - **Hewlett Packard Enterprise**, Technical Solution Consultant Intern (Jan to Jul 2022), Pune
-- **B.E. Computer Science and Engineering**, Amrita Vishwa Vidyapeetham, Coimbatore (2022)
+- **B.E. Computer Science and Engineering**, Amrita Vishwa Vidyapeetham, Coimbatore (2018 to 2022)
 
 ---
 
