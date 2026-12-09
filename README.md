@@ -33,7 +33,7 @@ Roles where I own a backend service end to end and build the LLM features that s
 
 ## AI work
 
-- **Job Radar:** a daily job-triage pipeline in LangGraph that combines deterministic pre-filtering, LLM fit scoring, and a human-review gate before any action is taken.
+- **[Job Hunt HQ](https://github.com/harsha-vardhan-dangeti/job-hunt-hq):** a scheduled Claude Code agent reads job-alert emails each morning, adds roles through a token-authenticated REST API, and tailors resumes from my master resume only. Deterministic checks (an ATS score that counts only keywords my real resume backs, and a fact check) keep it honest, and sending or applying stays my decision.
 - **Tech talks** at Qualcomm on AI/ML, vector databases, AWS SageMaker, and agentic AI development.
 - **Finalist**, Qualcomm QBUZZ Hackathon 2025.
 
@@ -43,8 +43,8 @@ Roles where I own a backend service end to end and build the LLM features that s
 | --- | --- | --- | --- |
 | **Tally** | Offline-first expense tracker PWA that logs spends from plain text or receipt photos (in-browser OCR). | React, TypeScript, Supabase | [Code](https://github.com/harsha-vardhan-dangeti/tally-web) · [Live](https://tally-web-kappa.vercel.app) |
 | **Turtle Runners** | Platform for a Hyderabad triathlon club: events, RSVPs, training logs, admin console. | Next.js, Supabase, Strava API, Google Maps | [Code](https://github.com/harsha-vardhan-dangeti/turtle-runners) · [Live](https://turtlerunners.vercel.app) |
-| **Job Hunt HQ** | Job-search tracker with a token-authenticated REST API that a scheduled AI agent writes new roles into. | Next.js, Supabase, REST API | [Code](https://github.com/harsha-vardhan-dangeti/job-hunt-hq) · [Live](https://job-hunt-hq-pi.vercel.app) |
-| **hvd.works** | My portfolio: React SPA with serverless GitHub and Credly APIs on Vercel, 160+ tests. | React, Vite, Vercel | [Code](https://github.com/harsha-vardhan-dangeti/portfolio) · [Live](https://hvd.works) |
+| **Job Hunt HQ** | Job-search tracker that a scheduled Claude Code agent writes to through a token-authenticated REST API, with resume guardrails. | Next.js, Supabase, REST API | [Code](https://github.com/harsha-vardhan-dangeti/job-hunt-hq) · [Live](https://job-hunt-hq-pi.vercel.app) |
+| **hvd.works** | My portfolio: React SPA with serverless GitHub and Credly APIs on Vercel, 200+ tests. | React, Vite, Vercel | [Code](https://github.com/harsha-vardhan-dangeti/portfolio) · [Live](https://hvd.works) |
 
 ## Stack
 
